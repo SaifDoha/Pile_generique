@@ -1,0 +1,9 @@
+# Fichiers générés
+bin/
+obj/
+*.o
+*.exe
+*.dll
+*.depend
+*.layout
+.vscode/
